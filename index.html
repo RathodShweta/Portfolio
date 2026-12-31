@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shweta Rathod | Web Developer & IT Student</title>
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="assets/myim.png">
+    <link rel="icon" type="image/jpeg" href="assets/myim.jpeg">
     <!-- Meta Tags -->
     <meta name="description"
         content="Portfolio of Shweta Rathod - Web Developer, Programmer, and Designer. Exploring the intersection of code and creativity.">
@@ -16,9 +16,10 @@
 </head>
 
 <body>
-    <div class="bg-glow">
+    <div class="bg-glow" aria-hidden="true">
         <div class="glow-1"></div>
         <div class="glow-2"></div>
+        <div class="glow-3"></div>
     </div>
 
     <!-- Header -->
@@ -32,9 +33,11 @@
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#internship">Internship</a></li>
                     <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
                 <div class="nav-actions">
+                    <a href="#contact" class="btn btn-primary nav-cta">Let's Connect</a>
                     <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
                         <i class="fas fa-moon"></i>
                     </button>
@@ -52,26 +55,30 @@
             <div class="hero-content">
                 <div class="hero-text">
                     <h1>Hi, I'm <span>Shweta Rathod</span></h1>
-                    <p>Web Developer | Programmer | Designer</p>
-                    <p>I am an Information Technology student passionate about creating responsive web applications and
+                    <p class="hero-badge">Web Developer | Programmer | Designer</p>
+                    <p class="hero-bio">I am an Information Technology student passionate about creating responsive web
+                        applications and
                         intuitive user experiences. I enjoy solving problems through code, designing clean interfaces,
                         and building projects that make a real impact.</p>
                     <div class="hero-btns">
                         <a href="#contact" class="btn btn-primary">Let's Connect <i class="fas fa-arrow-right"></i></a>
                         <a href="#projects" class="btn btn-secondary">View Work</a>
                     </div>
-                    <div class="social-links"
-                        style="justify-content: flex-start; margin-top: 1.5rem; margin-bottom: 0;">
+                    <div class="social-links hero-social">
                         <a href="https://www.linkedin.com/in/shweta-rathod01" target="_blank"><i
                                 class="fab fa-linkedin"></i></a>
                         <a href="https://github.com/RathodShweta" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.instagram.com/shhweta_16" target="_blank"><i
-                                class="fab fa-instagram"></i></a>
+
                     </div>
                 </div>
                 <div class="hero-image">
+                    <div class="hero-shape hero-shape-1" aria-hidden="true"></div>
+                    <div class="hero-shape hero-shape-2" aria-hidden="true"></div>
+                    <div class="hero-shape hero-shape-3" aria-hidden="true"></div>
                     <div class="image-wrapper">
-                        <img src="assets/myim.png" alt="Shweta Rathod Profile">
+                        <div class="image-inner">
+                            <img src="assets/myim.jpeg" alt="Shweta Rathod Profile">
+                        </div>
                     </div>
                 </div>
             </div>
@@ -102,7 +109,7 @@
                         <span class="edu-year">Current</span>
                         <h4>Bachelor of Engineering</h4>
                         <p class="edu-inst">Prof. Ram Meghe Institute of Technology & Research, Amravati</p>
-                        <p class="edu-details">Information Technology | CGPA: 7.89 / 10</p>
+                        <p class="edu-details">Information Technology | CGPA: 7.91 / 10</p>
                     </div>
                     <div class="edu-item">
                         <span class="edu-year">2021 - 2024</span>
@@ -130,16 +137,27 @@
                 <p>A comprehensive overview of my technical capabilities.</p>
             </div>
             <div class="skills-badges">
-                <span class="skill-badge"><i class="fab fa-html5"></i> HTML5</span>
-                <span class="skill-badge"><i class="fab fa-css3-alt"></i> CSS3</span>
+                <span class="skill-badge"><i class="fas fa-layer-group"></i> Full-Stack Development</span>
+                <span class="skill-badge"><i class="fas fa-laptop-code"></i> Software Development</span>
                 <span class="skill-badge"><i class="fab fa-js"></i> JavaScript</span>
-                <span class="skill-badge"><i class="fab fa-react"></i> React</span>
+                <span class="skill-badge"><i class="fab fa-react"></i> React.js</span>
                 <span class="skill-badge"><i class="fab fa-node-js"></i> Node.js</span>
-                <span class="skill-badge"><i class="fas fa-server"></i> Express</span>
-                <span class="skill-badge"><i class="fas fa-database"></i> MongoDB</span>
-                <span class="skill-badge"><i class="fas fa-database"></i> Sql</span>
-                <span class="skill-badge"><i class="fab fa-php"></i> PHP</span>
+                <span class="skill-badge"><i class="fas fa-server"></i> Express.js</span>
+                <span class="skill-badge"><i class="fas fa-leaf"></i> MongoDB</span>
+                <span class="skill-badge"><i class="fas fa-html5"></i> HTML5</span>
+                <span class="skill-badge"><i class="fab fa-css3-alt"></i> CSS3</span>
+                <span class="skill-badge"><i class="fas fa-code"></i> TypeScript</span>
+                <span class="skill-badge"><i class="fas fa-plug"></i> REST APIs</span>
+                <span class="skill-badge"><i class="fas fa-database"></i> SQL</span>
                 <span class="skill-badge"><i class="fab fa-python"></i> Python</span>
+                <span class="skill-badge"><i class="fab fa-git-alt"></i> Git</span>
+                <span class="skill-badge"><i class="fab fa-github"></i> GitHub</span>
+                <span class="skill-badge"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                <span class="skill-badge"><i class="fas fa-fire"></i> Firebase</span>
+                <span class="skill-badge"><i class="fas fa-mobile-screen-button"></i> Responsive Web Design</span>
+                <span class="skill-badge"><i class="fas fa-desktop"></i> Front-End Development</span>
+                <span class="skill-badge"><i class="fas fa-gears"></i> Back-End Development</span>
+                <span class="skill-badge"><i class="fab fa-php"></i> PHP</span>
             </div>
         </div>
     </section>
@@ -153,16 +171,31 @@
             </div>
             <div class="experience-timeline">
                 <div class="exp-item">
-                    <span class="exp-date">01 Jun 2023 - 17 Jul 2023</span>
-                    <h4>Web Development Intern</h4>
-                    <span class="exp-company"><i class="fas fa-building"></i> Symphonix IT Services LLP, Yavatmal</span>
-                    <ul class="exp-details">
-                        <li>Designed and coded user interface layouts using HTML5, CSS3, and modern JavaScript.</li>
-                        <li>Developed and optimized database workflows, schemas, and integration logic.</li>
-                        <li>Demonstrated strong multi-tasking skills and professional punctuality under independent project goals.</li>
-                        <li>Collaborated on building project dashboard components and travel itineraries.</li>
-                    </ul>
-                    <button class="btn btn-secondary view-internship-cert" style="margin-top: 1.2rem; padding: 0.6rem 1.2rem; border-radius: 6px; font-size: 0.9rem;"><i class="fas fa-certificate"></i> View Certificate</button>
+                    <div class="exp-body">
+                        <span class="exp-date exp-date-current">12 Oct - 04 Apr 2027 &middot; Present</span>
+                        <h4>Software Development Intern</h4>
+                        <span class="exp-company"><i class="fas fa-building"></i> Brightlant Software Solutions</span>
+                    </div>
+                </div>
+                <div class="exp-item">
+                    <div class="exp-body">
+                        <span class="exp-date">01 Jun 2023 - 17 Jul 2023</span>
+                        <h4>Web Development Intern</h4>
+                        <span class="exp-company"><i class="fas fa-building"></i> Symphonix IT Services LLP,
+                            Yavatmal</span>
+                        ```html
+                        <ul class="exp-details">
+                            <li>Learned the fundamentals of PHP, JavaScript, and SQL.</li>
+                            <li>Practiced basic PHP programming and server-side scripting concepts.</li>
+                            <li>Developed basic JavaScript logic and worked with interactive web elements.</li>
+                            <li>Learned SQL queries and basic database operations, including CRUD.</li>
+                        </ul>
+
+                    </div>
+                    <div class="exp-action">
+                        <button class="btn btn-pastel view-internship-cert"><i class="fas fa-certificate"></i> View
+                            Certificate</button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -178,6 +211,38 @@
 
 
             <div class="projects-grid">
+
+                <!-- Project 1: CPMS -->
+                <div class="project-card" data-category="fullstack"
+                    data-description="Developed a centralized placement management platform connecting students, recruiters, and TPOs. Implemented role-based authentication, student profile management, and placement drive management. Built automated eligibility filtering based on CGPA, branch, percentage, and backlogs. Integrated AI-powered mock interviews using Google Gemini API and resume upload functionality. Contributed to frontend development, database management, and backend API integration.">
+                    <div class="project-img">
+                        <img src="assets/cpms_preview.svg" alt="College Placement Management System (CPMS)">
+                        <div class="project-overlay">
+                            <span class="view-project">View Project Details</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Express.js</span>
+                            <span class="tag">React.js</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Google Gemini API</span>
+                            <span class="tag">REST APIs</span>
+                        </div>
+                        <h3>College Placement Management System (CPMS) | MERN Stack</h3>
+                        <ul class="project-highlights">
+                            <li>Developed a MERN-based College Placement Management System with role-based
+                                authentication, automated student eligibility filtering, placement drive management,
+                                resume uploads, and AI-powered mock interviews using Google Gemini API.</li>
+
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
 
                 <!-- Project 3 -->
                 <div class="project-card" data-category="frontend"
@@ -241,7 +306,62 @@
         </div>
     </section>
 
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Certificates</h2>
+                <p>Verified credentials and technical certifications.</p>
+            </div>
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="cert-card-top">
+                        <div class="cert-badge-icon cert-icon-blue"><i class="fas fa-award"></i></div>
+                        <span class="cert-card-date">November 14, 2026</span>
+                    </div>
+                    <h3>Prompt Engineering for Everyone</h3>
+                    <p class="cert-issuer"><i class="fas fa-building-columns"></i> Cognitive Class &middot; IBM
+                        Developer Skills Network</p>
+                    <p class="cert-meta">Course Code: AI0117EN (IBMSkillsNetwork)</p>
+                    <div class="cert-actions">
+                        <a href="assets/IBMSkill-Certificate.pdf" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-pastel"><i class="fas fa-file-pdf"></i> View Certificate</a>
+                        <a href="https://courses.cognitiveclass.ai/certificates/01a305286e9b43e5ad16fea1e70a7385"
+                            target="_blank" rel="noopener noreferrer" class="proj-link"><i
+                                class="fas fa-check-circle"></i> Verify</a>
+                    </div>
+                </div>
 
+                <div class="certificate-card">
+                    <div class="cert-card-top">
+                        <div class="cert-badge-icon cert-icon-lavender"><i class="fas fa-database"></i></div>
+                        <span class="cert-card-date">15 Nov, 2026</span>
+                    </div>
+                    <h3>SQL (Basic)</h3>
+                    <p class="cert-issuer"><i class="fas fa-code"></i> HackerRank</p>
+                    <p class="cert-meta">Certificate ID: 7743C53373AE</p>
+                    <div class="cert-actions">
+                        <a href="assets/sql_basic%20certificate.pdf" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-pastel"><i class="fas fa-file-pdf"></i> View Certificate</a>
+                    </div>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="cert-card-top">
+                        <div class="cert-badge-icon cert-icon-mint"><i class="fas fa-layer-group"></i></div>
+                        <span class="cert-card-date">15 Nov, 2026</span>
+                    </div>
+                    <h3>SQL (Intermediate)</h3>
+                    <p class="cert-issuer"><i class="fas fa-code"></i> HackerRank</p>
+                    <p class="cert-meta">Certificate ID: 1541CE0EF504</p>
+                    <div class="cert-actions">
+                        <a href="assets/sql_intermediate%20certificate.pdf" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-pastel"><i class="fas fa-file-pdf"></i> View Certificate</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Contact Section -->
     <section id="contact">
@@ -250,53 +370,55 @@
                 <h2>Get In Touch</h2>
                 <p>Have a project in mind or just want to say hi? Feel free to reach out!</p>
             </div>
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
-                        <div>
-                            <h4>Email Me</h4>
-                            <p>rathodshweta281@gmail.com</p>
+            <div class="contact-card-wrapper">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>rathodshweta281@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fas fa-location-dot"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Amravati, Maharashtra, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fab fa-linkedin-in"></i></div>
+                            <div>
+                                <h4>Connect</h4>
+                                <p>linkedin.com/in/shweta-rathod01</p>
+                            </div>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <div class="icon-box"><i class="fas fa-location-dot"></i></div>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Amravati, Maharashtra, India</p>
-                        </div>
+                    <div class="contact-form">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name">Full Name</label>
+                                <input type="text" id="form-name" name="name" class="form-input" placeholder="Your Name"
+                                    required>
+                                <span class="error-msg">Name is required (minimum 3 characters).</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" name="email" class="form-input"
+                                    placeholder="email@example.com" required>
+                                <span class="error-msg">Please enter a valid email address.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Your Message</label>
+                                <textarea id="form-message" name="message" class="form-input"
+                                    placeholder="Tell me about your project..." required></textarea>
+                                <span class="error-msg">Message is required (minimum 10 characters).</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary contact-submit-btn">Send
+                                Message</button>
+                        </form>
                     </div>
-                    <div class="contact-item">
-                        <div class="icon-box"><i class="fab fa-linkedin-in"></i></div>
-                        <div>
-                            <h4>Connect</h4>
-                            <p>linkedin.com/in/shweta-rathod01</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form id="contact-form" novalidate>
-                        <div class="form-group">
-                            <label for="form-name">Full Name</label>
-                            <input type="text" id="form-name" name="name" class="form-input" placeholder="Your Name"
-                                required>
-                            <span class="error-msg">Name is required (minimum 3 characters).</span>
-                        </div>
-                        <div class="form-group">
-                            <label for="form-email">Email Address</label>
-                            <input type="email" id="form-email" name="email" class="form-input"
-                                placeholder="email@example.com" required>
-                            <span class="error-msg">Please enter a valid email address.</span>
-                        </div>
-                        <div class="form-group">
-                            <label for="form-message">Your Message</label>
-                            <textarea id="form-message" name="message" class="form-input"
-                                placeholder="Tell me about your project..." required></textarea>
-                            <span class="error-msg">Message is required (minimum 10 characters).</span>
-                        </div>
-                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send
-                            Message</button>
-                    </form>
                 </div>
             </div>
         </div>
@@ -357,11 +479,11 @@
 
     <!-- Certificate Modal -->
     <div id="certificate-modal" class="modal">
-        <div class="modal-content" style="max-width: 550px; padding: 2rem; border-radius: 12px; position: relative;">
-            <span class="close-cert-modal" style="position: absolute; top: 0.8rem; right: 1.2rem; font-size: 2rem; cursor: pointer; color: var(--text-dim); transition: var(--transition-smooth);">&times;</span>
-            <h3 id="cert-modal-title" style="margin-bottom: 1.2rem; color: var(--text-main); font-size: 1.4rem;">Certificate</h3>
-            <div style="border-radius: 8px; overflow: hidden; border: 1px solid var(--card-border); background: var(--bg-color); display: flex; align-items: center; justify-content: center; width: 100%; height: 420px; padding: 10px;">
-                <img id="cert-modal-img" src="" alt="Certificate" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
+        <div class="modal-content cert-modal-content">
+            <span class="close-cert-modal">&times;</span>
+            <h3 id="cert-modal-title">Certificate</h3>
+            <div class="cert-modal-frame">
+                <img id="cert-modal-img" src="" alt="Certificate">
             </div>
         </div>
     </div>
