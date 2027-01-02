@@ -27,7 +27,7 @@
         <div class="container">
             <nav>
                 <a href="#" class="logo">SR.</a>
-                <ul class="nav-links">
+                <ul class="nav-links" id="primary-nav">
                     <li><a href="#home" class="active">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#skills">Skills</a></li>
@@ -41,13 +41,15 @@
                     <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
                         <i class="fas fa-moon"></i>
                     </button>
-                    <div class="hamburger">
-                        <i class="fas fa-bars"></i>
-                    </div>
+                    <button type="button" class="hamburger" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu"
+                        aria-expanded="false" aria-controls="primary-nav">
+                        <i class="fas fa-bars" aria-hidden="true"></i>
+                    </button>
                 </div>
             </nav>
         </div>
     </header>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
 
     <!-- Hero Section -->
     <section class="hero" id="home">
@@ -136,28 +138,76 @@
                 <h2>Technical Toolkit</h2>
                 <p>A comprehensive overview of my technical capabilities.</p>
             </div>
-            <div class="skills-badges">
-                <span class="skill-badge"><i class="fas fa-layer-group"></i> Full-Stack Development</span>
-                <span class="skill-badge"><i class="fas fa-laptop-code"></i> Software Development</span>
-                <span class="skill-badge"><i class="fab fa-js"></i> JavaScript</span>
-                <span class="skill-badge"><i class="fab fa-react"></i> React.js</span>
-                <span class="skill-badge"><i class="fab fa-node-js"></i> Node.js</span>
-                <span class="skill-badge"><i class="fas fa-server"></i> Express.js</span>
-                <span class="skill-badge"><i class="fas fa-leaf"></i> MongoDB</span>
-                <span class="skill-badge"><i class="fas fa-html5"></i> HTML5</span>
-                <span class="skill-badge"><i class="fab fa-css3-alt"></i> CSS3</span>
-                <span class="skill-badge"><i class="fas fa-code"></i> TypeScript</span>
-                <span class="skill-badge"><i class="fas fa-plug"></i> REST APIs</span>
-                <span class="skill-badge"><i class="fas fa-database"></i> SQL</span>
-                <span class="skill-badge"><i class="fab fa-python"></i> Python</span>
-                <span class="skill-badge"><i class="fab fa-git-alt"></i> Git</span>
-                <span class="skill-badge"><i class="fab fa-github"></i> GitHub</span>
-                <span class="skill-badge"><i class="fas fa-wind"></i> Tailwind CSS</span>
-                <span class="skill-badge"><i class="fas fa-fire"></i> Firebase</span>
-                <span class="skill-badge"><i class="fas fa-mobile-screen-button"></i> Responsive Web Design</span>
-                <span class="skill-badge"><i class="fas fa-desktop"></i> Front-End Development</span>
-                <span class="skill-badge"><i class="fas fa-gears"></i> Back-End Development</span>
-                <span class="skill-badge"><i class="fab fa-php"></i> PHP</span>
+            <div class="skills-categories">
+                <div class="skill-category-card skill-cat-blue">
+                    <div class="skill-cat-header">
+                        <span class="skill-cat-icon"><i class="fas fa-layer-group"></i></span>
+                        <h3>Development</h3>
+                    </div>
+                    <div class="skill-cat-list">
+                        <span class="skill-badge"><i class="fas fa-layer-group"></i> Full-Stack Development</span>
+                        <span class="skill-badge"><i class="fas fa-laptop-code"></i> Software Development</span>
+                        <span class="skill-badge"><i class="fas fa-desktop"></i> Front-End Development</span>
+                        <span class="skill-badge"><i class="fas fa-gears"></i> Back-End Development</span>
+                        <span class="skill-badge"><i class="fas fa-mobile-screen-button"></i> Responsive Web Design</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card skill-cat-lavender">
+                    <div class="skill-cat-header">
+                        <span class="skill-cat-icon"><i class="fas fa-palette"></i></span>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-cat-list">
+                        <span class="skill-badge"><i class="fab fa-html5"></i> HTML5</span>
+                        <span class="skill-badge"><i class="fab fa-css3-alt"></i> CSS3</span>
+                        <span class="skill-badge"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="skill-badge"><i class="fas fa-code"></i> TypeScript</span>
+                        <span class="skill-badge"><i class="fab fa-react"></i> React.js</span>
+                        <span class="skill-badge"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card skill-cat-mint">
+                    <div class="skill-cat-header">
+                        <span class="skill-cat-icon"><i class="fas fa-server"></i></span>
+                        <h3>Backend &amp; Languages</h3>
+                    </div>
+                    <div class="skill-cat-list">
+                        <span class="skill-badge"><i class="fab fa-node-js"></i> Node.js</span>
+                        <span class="skill-badge"><i class="fas fa-server"></i> Express.js</span>
+                        <span class="skill-badge"><i class="fas fa-plug"></i> REST APIs</span>
+                        <span class="skill-badge"><i class="fab fa-python"></i> Python</span>
+                        <span class="skill-badge"><i class="fab fa-php"></i> PHP</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card skill-cat-peach">
+                    <div class="skill-cat-header">
+                        <span class="skill-cat-icon"><i class="fas fa-database"></i></span>
+                        <h3>Database &amp; Tools</h3>
+                    </div>
+                    <div class="skill-cat-list">
+                        <span class="skill-badge"><i class="fas fa-leaf"></i> MongoDB</span>
+                        <span class="skill-badge"><i class="fas fa-database"></i> SQL</span>
+                        <span class="skill-badge"><i class="fas fa-fire"></i> Firebase</span>
+                        <span class="skill-badge"><i class="fab fa-git-alt"></i> Git</span>
+                        <span class="skill-badge"><i class="fab fa-github"></i> GitHub</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card skill-cat-amber">
+                    <div class="skill-cat-header">
+                        <span class="skill-cat-icon"><i class="fas fa-vial"></i></span>
+                        <h3>Testing &amp; QA</h3>
+                    </div>
+                    <div class="skill-cat-list">
+                        <span class="skill-badge"><i class="fas fa-vial"></i> Software Testing</span>
+                        <span class="skill-badge"><i class="fas fa-bug"></i> Manual Testing</span>
+                        <span class="skill-badge"><i class="fas fa-display"></i> UI Testing</span>
+                        <span class="skill-badge"><i class="fas fa-database"></i> Database Testing</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -172,7 +222,7 @@
             <div class="experience-timeline">
                 <div class="exp-item">
                     <div class="exp-body">
-                        <span class="exp-date exp-date-current">12 Oct - 04 Apr 2027 &middot; Present</span>
+                        <span class="exp-date exp-date-current">12 Oct - 12 jan 2027 &middot; Present</span>
                         <h4>Software Development Intern</h4>
                         <span class="exp-company"><i class="fas fa-building"></i> Brightlant Software Solutions</span>
                     </div>
@@ -183,7 +233,7 @@
                         <h4>Web Development Intern</h4>
                         <span class="exp-company"><i class="fas fa-building"></i> Symphonix IT Services LLP,
                             Yavatmal</span>
-                        ```html
+
                         <ul class="exp-details">
                             <li>Learned the fundamentals of PHP, JavaScript, and SQL.</li>
                             <li>Practiced basic PHP programming and server-side scripting concepts.</li>

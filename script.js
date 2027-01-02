@@ -55,8 +55,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Intersection Observer for Scroll Animations
     const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
+        threshold: 0.02,
+        rootMargin: '0px 0px -20px 0px'
     };
 
     const observer = new IntersectionObserver((entries) => {
@@ -126,31 +126,79 @@ document.addEventListener('DOMContentLoaded', () => {
     `;
     document.head.appendChild(style);
 
-    // Mobile Menu Toggle
+    // Mobile Menu Toggle & Accessibility Controller
     const hamburger = document.querySelector('.hamburger');
     const navLinks = document.querySelector('.nav-links');
+    const navBackdrop = document.getElementById('nav-backdrop');
+    const MOBILE_BREAKPOINT = 991;
+
+    function setMobileMenuState(isOpen) {
+        if (!hamburger || !navLinks) return;
+        navLinks.classList.toggle('active', isOpen);
+        if (navBackdrop) {
+            navBackdrop.classList.toggle('active', isOpen);
+        }
+        hamburger.setAttribute('aria-expanded', String(isOpen));
+        document.body.classList.toggle('menu-open', isOpen);
+
+        const icon = hamburger.querySelector('i');
+        if (icon) {
+            icon.classList.toggle('fa-bars', !isOpen);
+            icon.classList.toggle('fa-times', isOpen);
+        }
+    }
+
+    function closeMobileMenu() {
+        setMobileMenuState(false);
+    }
 
     if (hamburger && navLinks) {
-        hamburger.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            const icon = hamburger.querySelector('i');
-            if (icon) {
-                icon.classList.toggle('fa-bars');
-                icon.classList.toggle('fa-times');
+        // Ensure hidden by default on load
+        closeMobileMenu();
+
+        hamburger.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const isCurrentlyOpen = navLinks.classList.contains('active');
+            setMobileMenuState(!isCurrentlyOpen);
+        });
+
+        // Close menu when clicking a navigation link
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        // Close menu when clicking the backdrop overlay
+        if (navBackdrop) {
+            navBackdrop.addEventListener('click', closeMobileMenu);
+        }
+
+        // Close menu when clicking outside the navbar
+        document.addEventListener('click', (e) => {
+            if (!navLinks.classList.contains('active')) return;
+            const clickedInsideMenu = navLinks.contains(e.target);
+            const clickedToggle = hamburger.contains(e.target);
+            if (!clickedInsideMenu && !clickedToggle) {
+                closeMobileMenu();
             }
         });
 
-        // Close menu when clicking a link
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                const icon = hamburger.querySelector('i');
-                if (icon) {
-                    icon.classList.add('fa-bars');
-                    icon.classList.remove('fa-times');
-                }
-            });
+        // Close menu on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+                closeMobileMenu();
+            }
         });
+
+        // Close menu when resizing to desktop width
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > MOBILE_BREAKPOINT && navLinks.classList.contains('active')) {
+                closeMobileMenu();
+            }
+        });
+
+        // Close menu on history/hash navigation or page leave
+        window.addEventListener('hashchange', closeMobileMenu);
+        window.addEventListener('pagehide', closeMobileMenu);
     }
 
 
